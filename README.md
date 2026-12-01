@@ -43,8 +43,8 @@ Desarrollador de software (**Matrícula de Honor en DAM**) especializándome en 
 
 ## 📈 Estadísticas en GitHub
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelCoreLabs&layout=compact&theme=tokyonight&hide=procfile)](https://github.com/SamuelCoreLabs)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SamuelCoreLabs&show_icons=true&theme=tokyonight)](https://github.com/SamuelCoreLabs)
+[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SamuelCoreLabs&theme=tokyonight)](https://github.com/SamuelCoreLabs)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SamuelCoreLabs&theme=tokyonight)](https://github.com/SamuelCoreLabs)
 
 ---
 
