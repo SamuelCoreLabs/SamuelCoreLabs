@@ -3,6 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-cabeza-a98405349/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamuelCoreLabs)
 [![Portfolio](https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=white)](https://samuel-cabeza-portfolio.vercel.app)
+
 **Software Developer | Full-Stack & Ciberseguridad**  
 Desarrollador de software (**Matrícula de Honor en DAM**) especializándome en ciberseguridad. Construyo aplicaciones web y herramientas enfocadas en rendimiento, arquitectura limpia y seguridad desde el diseño.
 
